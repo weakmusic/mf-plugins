@@ -1,51 +1,50 @@
 {
   "desc": "0.2.0",
   "plugins": [
-    
     {
       "name": "bilibili",
-      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/bilibili/index.js",
+      "url": "https://raw.githubusercontent.com/maotoumao/MusicFreePlugins/v0.1/dist/bilibili/index.js",
       "version": "0.2.3"
     },
     {
       "name": "WebDAV",
-      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/webdav/index.js",
+      "url": "https://raw.githubusercontent.com/maotoumao/MusicFreePlugins/v0.1/dist/webdav/index.js",
       "version": "0.0.2"
     },
     {
-      "name": "歌曲宝",
-      "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/gequbao.js",
+      "name": "WebDAV-123pan",
+      "url": "https://raw.githubusercontent.com/weakmusic/mf-plugins/main/webdav-123pan.js",
       "version": "0.0.6"
     },
     {
+      "name": "歌曲宝",
+      "url": "https://raw.githubusercontent.com/buaiwanyouxi/musicfree-all/main/musicfree-gequbao/gequbao.js",
+      "version": "1.0.0"
+    },
+    {
       "name": "5sing",
-      "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/5sing.js",
-      "version": "0.0.3"
+      "url": "https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/5sing-source.plugin.js",
+      "version": "1.0.2"
     },
     {
       "name": "好听轻音乐",
-      "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/htqyy.js",
-      "version": "0.1.0"
+      "url": "https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/htqyy-source.plugin.js",
+      "version": "1.2.3"
     },
     {
       "name": "小芸音乐",
-      "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/xiaoyun.js",
-      "version": "0.0.2"
+      "url": "https://fastly.jsdelivr.net/gh/Huibq/keep-alive/Music_Free/xiaoyun.js",
+      "version": "0.3.0"
     },
     {
       "name": "小蜜音乐",
-      "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/xiaomi.js",
-      "version": "0.0.2"
+      "url": "https://fastly.jsdelivr.net/gh/Huibq/keep-alive/Music_Free/xiaomi.js",
+      "version": "0.3.0"
     },
     {
       "name": "小蜗音乐",
-      "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/xiaowo.js",
-      "version": "0.0.2"
-    },
-    {
-      "name": "网易",
-      "url": "http://music.haitangw.net/cqapi/wy.js",
-      "version": "0.1.0"
+      "url": "https://fastly.jsdelivr.net/gh/Huibq/keep-alive/Music_Free/xiaowo.js",
+      "version": "0.3.0"
     },
     {
       "name": "W电台",
